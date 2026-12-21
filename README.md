@@ -13,3 +13,9 @@ Use ADB without cable.
 
 ## Warning
 Turn wireless debugging OFF after work. Anyone on same Wi-Fi could try connect.
+
+## If it does not work
+
+- `adb devices` empty: driver problem or USB debugging OFF.
+- `unauthorized`: accept prompt on phone screen.
+- Script closes fast: copy Platform-Tools files in same folder.
