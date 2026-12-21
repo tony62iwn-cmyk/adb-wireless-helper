@@ -1,4 +1,4 @@
-# Adb Wireless Helper
+# ADB Wireless Helper
 
 Connect ADB over Wi-Fi without cable. Pair and connect helper.
 
@@ -19,3 +19,7 @@ Turn wireless debugging OFF after work. Anyone on same Wi-Fi could try connect.
 - `adb devices` empty: driver problem or USB debugging OFF.
 - `unauthorized`: accept prompt on phone screen.
 - Script closes fast: copy Platform-Tools files in same folder.
+
+## Download
+
+Download the zip from Releases, unzip it, then follow steps above.
